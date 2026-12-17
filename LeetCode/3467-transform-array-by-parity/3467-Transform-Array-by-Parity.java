@@ -10,14 +10,7 @@ class Solution {
       int left=0;
       while(left <= right)
       {
-         if(nums[left]%2==0 && nums[right]%2!=0) 
-         {
-            nums[left]=0;
-            nums[right]=1;
-            left++;
-            right--;
-         }
-         else if(nums[left]%2==0)
+        if(nums[left]%2==0)
          {
             nums[left]=0;
             left++;
